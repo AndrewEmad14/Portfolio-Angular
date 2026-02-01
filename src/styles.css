@@ -1,1 +1,18 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  /* CSS HEX */
+--almond-silk: #ECD4CAff;
+--ash-brown: #5E4F45ff;
+--charcoal: #49474Bff;
+--desert-sand: #E6C1ADff;
+--deep-mocha: #3C342Eff;
+}
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Prevents accidental horizontal scrolling */
+}
+body{
+  background-color: var(--almond-silk);
+  scroll-behavior: smooth;
+}

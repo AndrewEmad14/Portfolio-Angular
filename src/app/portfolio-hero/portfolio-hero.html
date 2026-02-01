@@ -1,0 +1,47 @@
+<!-- <div class="text-white">
+  <h1>{{username()}}</h1>
+  <h3>{{title()}}</h3>
+  <img [src]="imageSrc()" class="img-fluid">
+</div> -->
+
+<!-- 
+<div class="card text-bg-dark p-5">
+  <img src="assets/pfp.jpg" class="card-img" alt="profile">
+  <div class="card-img-overlay d-flex flex-column justify-content-center">
+    <h5 class="card-title">Card title</h5>
+    <h5 class="card-title">Card title</h5>
+
+  </div>
+</div> -->
+
+<!-- <div class="position-relative">
+  <img src="assets/PFP.jpg" class="img-fluid" alt="Profile">
+  <div class="position-absolute bottom-0 start-0 text-white p-3">
+    <h1>{{username()}}</h1>
+    <p>{{title()}}</p>
+  </div>
+</div> -->
+<div
+  class="hero-section vh-100 d-flex align-items-center justify-content-center text-center text-white"
+  style="
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+      url('assets/pfp.jpg') center/cover no-repeat;
+  "
+>
+  <div class="container">
+    <h1 class="display-1 fw-bold mb-4">{{ username() }}</h1>
+    <h2 class="display-3 fw-bold mb-5">{{ title() }}</h2>
+    <a
+      href="#app-portfolio-footer"
+      class="btn border border-3 btn-outline-light btn-lg col-2 fw-bold "
+      >Contact Me</a
+    >
+    <a
+      class="btn btn-outline-light border border-3 btn-lg col-2 fw-bold ms-3"
+      href="assets/Andrew-Emad-Cv.pdf"
+      download
+      >Download Resume</a
+    >
+  </div>
+</div>
